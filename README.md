@@ -82,9 +82,9 @@ ifablate validate --tasks data/tasks.jsonl
 ifablate smoke --tasks data/tasks.jsonl --task-id dev-locate-01 --model $M      # read the transcript
 ifablate bench --model $M --episodes 630                                         # time estimate
 ifablate run --tasks data/tasks.jsonl --split dev --conditions C0,C1,C2,C3,C4,C5 --seeds 0 --model $M --out runs/dev
-ifablate select-c6 --runs runs/dev --out c6.json
-# freeze tasks.jsonl and c6.json (commit), then:
-ifablate run --tasks data/tasks.jsonl --split test --conditions C0,C1,C2,C3,C4,C5,C6 --c6 c6.json --seeds 0,1,2 --model $M --out runs/test
+ifablate select-c6 --runs runs/dev --out runs/c6.json
+# freeze tasks.jsonl and runs/c6.json (commit), then:
+ifablate run --tasks data/tasks.jsonl --split test --conditions C0,C1,C2,C3,C4,C5,C6 --c6 runs/c6.json --seeds 0,1,2 --model $M --out runs/test
 ifablate evaluate --runs runs/test --tags many_search_hits
 ```
 
