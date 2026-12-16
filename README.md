@@ -1,4 +1,4 @@
-# ifablate: a controlled tool-interface ablation for a local code-navigation agent
+A controlled tool-interface ablation for a local code-navigation agent
 
 CS 5130 Data at Scale, Fall 2026. Theme 6, Track A, difficulty: Interface.
 
