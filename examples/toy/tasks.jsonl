@@ -1,0 +1,3 @@
+{"id": "dev-locate-01", "split": "dev", "type": "locate", "repo": "repos/calc", "prompt": "Where is the constant DEFAULT_TIMEOUT defined?", "accept": ["calc/settings.py:3"], "tags": []}
+{"id": "dev-trace-01", "split": "dev", "type": "trace", "repo": "repos/calc", "prompt": "If connect('h') is called with no timeout, what timeout value does it use?", "accept": ["30"]}
+{"id": "dev-fix-01", "split": "dev", "type": "fix", "repo": "repos/calc_fix01", "prompt": "The add function returns the wrong result. Fix it.", "visible_test_cmd": ["{python}", "-m", "unittest", "discover", "-s", "tests", "-t", "."], "hidden_test_cmd": ["{python}", "-m", "unittest", "discover", "-s", "tests_hidden", "-t", "."], "hidden_tests": "hidden/fix-01"}

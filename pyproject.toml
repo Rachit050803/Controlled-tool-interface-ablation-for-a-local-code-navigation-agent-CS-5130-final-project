@@ -1,0 +1,20 @@
+[project]
+name = "ifablate"
+version = "0.1.0"
+description = "Controlled tool-interface ablation for a local code-navigation agent (CS 5130)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mlx = ["mlx-lm"]
+dev = ["pytest"]
+analysis = ["matplotlib"]
+
+[project.scripts]
+ifablate = "ifablate.cli:main"
+
+[tool.setuptools]
+packages = ["ifablate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

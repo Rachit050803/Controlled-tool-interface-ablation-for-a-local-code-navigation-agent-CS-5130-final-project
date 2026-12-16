@@ -1,4 +1,4 @@
-# ifablate: a controlled tool-interface ablation for a local code-navigation agent
+A controlled tool-interface ablation for a local code-navigation agent
 
 CS 5130 Data at Scale, Fall 2026. Theme 6, Track A, difficulty: Interface.
 
@@ -43,10 +43,11 @@ scripts/          task specs and the builder that computes and verifies every an
 ## Install and test
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[mlx,dev]"
-python -m pytest -q          # or: python -m unittest discover -s tests -t .
-pip install -e ".[analysis]"  # matplotlib, only needed for analysis/make_figures.py
+scripts/reproduce.sh <model>   # creates .venv with pinned versions, runs the tests, then the full experiment
+# or set up by hand:
+python3.13 -m venv .venv && source .venv/bin/activate
+pip install -r requirements-lock.txt && pip install --no-deps -e .
+python -m pytest -q
 ```
 
 ## Task suite
