@@ -1,0 +1,6 @@
+condition,feature,feature_loc,median_prompt_tokens,token_change_vs_C0,success_change_vs_C0
+C1,window,8,29661.5,3646.0,-0.05555555555555556
+C2,window,8,29606.5,3591.0,-0.12222222222222223
+C3,line_numbers,4,19523.5,-6492.0,0.055555555555555566
+C4,structured_errors,61,30499.5,4484.0,0.0
+C5,search_page_size,11,26060.5,45.0,-0.011111111111111112

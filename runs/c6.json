@@ -1,0 +1,16 @@
+{
+  "window": 100,
+  "line_numbers": true,
+  "structured_errors": true,
+  "search_page_size": null,
+  "source": {
+    "dev_gains_vs_C0": {
+      "C1": 0.06666666666666667,
+      "C2": 0.0,
+      "C3": 0.06666666666666667,
+      "C4": 0.06666666666666667,
+      "C5": 0.0
+    },
+    "rule": "Pre-registered rule for the combined condition, applied to DEV results only: for each factor, take the level whose paired gain over C0 is largest, and only if it is > 0; otherwise keep the baseline level. Ties go to the baseline level."
+  }
+}
