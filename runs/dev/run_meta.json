@@ -1,0 +1,74 @@
+{
+  "backend": {
+    "backend": "mlx",
+    "model": "mlx-community/Qwen3.5-9B-MLX-4bit",
+    "mlx_lm_version": "0.32.2",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "max_new_tokens": 1024,
+    "prompt_cache": true,
+    "enable_thinking": false
+  },
+  "run_config": {
+    "max_steps": 25,
+    "max_prompt_tokens": 32768,
+    "max_new_tokens": 1024,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "max_consecutive_malformed": 3,
+    "test_timeout_s": 60,
+    "episode_timeout_s": 900
+  },
+  "conditions": {
+    "C0": {
+      "name": "C0",
+      "window": null,
+      "line_numbers": false,
+      "structured_errors": false,
+      "search_page_size": null
+    },
+    "C1": {
+      "name": "C1",
+      "window": 100,
+      "line_numbers": false,
+      "structured_errors": false,
+      "search_page_size": null
+    },
+    "C2": {
+      "name": "C2",
+      "window": 30,
+      "line_numbers": false,
+      "structured_errors": false,
+      "search_page_size": null
+    },
+    "C3": {
+      "name": "C3",
+      "window": null,
+      "line_numbers": true,
+      "structured_errors": false,
+      "search_page_size": null
+    },
+    "C4": {
+      "name": "C4",
+      "window": null,
+      "line_numbers": false,
+      "structured_errors": true,
+      "search_page_size": null
+    },
+    "C5": {
+      "name": "C5",
+      "window": null,
+      "line_numbers": false,
+      "structured_errors": false,
+      "search_page_size": 20
+    }
+  },
+  "seeds": [
+    0
+  ],
+  "tasks_sha256": "012a9b4584456ee667287f0bc1dbfdfbace2ed11fa9a3f3d2458d0373414695a",
+  "python": "3.13.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "git_commit": "ec8123d948ea389a9382e88d0866858ed906a045",
+  "order_seed": 0
+}
